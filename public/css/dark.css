@@ -1,0 +1,547 @@
+/* =========================================================
+   DARK MODE — activated by <html class="dark"> (see sidebar toggle)
+   Overrides the light Tailwind utilities / dashboard shell colours.
+   ========================================================= */
+
+html.dark{
+    color-scheme: dark;
+    --background: #0b1120;
+    --card-line: #1f2937;
+    --ink: #e2e8f0;
+    --ink-soft: #cbd5e1;
+    --muted: #94a3b8;
+    --line: rgba(255,255,255,.08);
+}
+
+html.dark body{ background: #0b1120 !important; color: #e2e8f0; }
+html.dark ::-webkit-scrollbar-thumb{ background: #334155; }
+
+/* ---------- Navbar ---------- */
+html.dark .navbar{ background: #111827; border-bottom-color: #1f2937; }
+html.dark .page-title .en{ color: #f8fafc; }
+html.dark .page-title .km{ color: #94a3b8; }
+html.dark .hamburger{ color: #f3d27a; }
+html.dark .hamburger:hover{ background: #1f2937; }
+html.dark .navbar-search input{ background: #1f2937; color: #e2e8f0; }
+html.dark .navbar-search input::placeholder{ color: #64748b; }
+html.dark .navbar-search input:focus{ background: #0f172a; border-color: #d9a521; }
+html.dark .navbar-search i{ color: #94a3b8; }
+html.dark .navbar-divider{ background: #1f2937; }
+html.dark .user-menu:hover{ background: #1f2937; }
+html.dark .user-name{ color: #f1f5f9; }
+html.dark .user-role{ color: #94a3b8; }
+html.dark .user-caret{ color: #94a3b8; }
+html.dark .icon-btn:hover{ background: #1f2937; color: #f3d27a; }
+html.dark .overlay{ background: rgba(0,0,0,.65); }
+
+/* ---------- Surfaces (Tailwind light utilities) ---------- */
+html.dark .bg-white,
+html.dark .bg-white\/80,
+html.dark .bg-white\/90,
+html.dark .bg-white\/95{ background-color: #111827 !important; }
+
+html.dark .bg-slate-50,
+html.dark .bg-gray-50,
+html.dark .bg-\[\#f8fafc\],
+html.dark .bg-\[\#faf6f6\]{ background-color: #0f172a !important; }
+
+html.dark .bg-slate-100,
+html.dark .bg-gray-100{ background-color: #1e293b !important; }
+
+html.dark .bg-slate-300,
+html.dark .bg-gray-300{ background-color: #334155 !important; }
+
+html.dark .bg-\[\#fdf6e0\]\/60{ background-color: rgba(217,165,33,.12) !important; }
+
+html.dark .bg-\[\#fdf4f5\],
+html.dark .bg-\[\#fbe9ec\]{ background-color: #1f1720 !important; }
+
+html.dark .bg-\[\#fdf6e0\]{ background-color: #2a2312 !important; }
+
+html.dark .bg-rose-50,
+html.dark .bg-red-50{ background-color: rgba(225,29,72,.14) !important; }
+html.dark .bg-amber-50,
+html.dark .bg-yellow-50{ background-color: rgba(217,165,33,.14) !important; }
+html.dark .bg-emerald-50,
+html.dark .bg-green-50{ background-color: rgba(16,185,129,.14) !important; }
+html.dark .bg-sky-50,
+html.dark .bg-blue-50,
+html.dark .bg-indigo-50{ background-color: rgba(59,130,246,.14) !important; }
+
+html.dark .bg-slate-900,
+html.dark .bg-slate-800{ background-color: #0b1120 !important; }
+
+/* ---------- Text ---------- */
+html.dark .text-slate-900,
+html.dark .text-gray-900,
+html.dark .text-slate-800,
+html.dark .text-gray-800{ color: #f1f5f9 !important; }
+
+html.dark .text-slate-700,
+html.dark .text-gray-700{ color: #cbd5e1 !important; }
+
+html.dark .text-slate-600,
+html.dark .text-gray-600,
+html.dark .text-slate-500,
+html.dark .text-gray-500,
+html.dark .text-slate-400{ color: #94a3b8 !important; }
+
+html.dark .text-rose-900,
+html.dark .text-rose-800{ color: #fecdd3 !important; }
+html.dark .text-amber-900,
+html.dark .text-amber-800{ color: #fde68a !important; }
+html.dark .text-emerald-900,
+html.dark .text-emerald-800{ color: #a7f3d0 !important; }
+
+html.dark .text-\[\#5a0f1b\],
+html.dark .text-\[\#3b0a12\],
+html.dark .text-\[\#7a1424\],
+html.dark .text-\[\#9a1b2f\],
+html.dark .text-\[\#2a1a1d\],
+html.dark .text-\[\#a97c0f\]{ color: #f3d27a !important; }
+
+html.dark .text-red-500,
+html.dark .text-red-600,
+html.dark .text-red-700{ color: #f87171 !important; }
+
+/* gold buttons / badges keep dark text on their gold background */
+html.dark .bku-btn-gold,
+html.dark .bku-btn-gold *,
+html.dark .bg-\[\#d9a521\], html.dark .bg-\[\#d9a521\] *,
+html.dark .bg-\[\#d9a521\]\/70, html.dark .bg-\[\#d9a521\]\/70 *,
+html.dark .bg-\[\#f0c24a\], html.dark .bg-\[\#f0c24a\] *,
+html.dark .bg-\[\#f3d27a\], html.dark .bg-\[\#f3d27a\] *,
+html.dark .bg-\[\#f7d582\], html.dark .bg-\[\#f7d582\] *,
+html.dark .hover\:bg-\[\#d9a521\]:hover, html.dark .hover\:bg-\[\#d9a521\]:hover *{ color: #3b0a12 !important; }
+html.dark .bku-btn-outline{ border-color: #d9a521; color: #f3d27a; }
+html.dark .bku-btn-outline:hover{ background: #1f2937; }
+
+/* ---------- Borders / dividers ---------- */
+html.dark .border-slate-200,
+html.dark .border-slate-100,
+html.dark .border-slate-300,
+html.dark .border-gray-200,
+html.dark .border-gray-100,
+html.dark .border-\[\#efe3e5\],
+html.dark .border-\[\#f3e8ea\],
+html.dark .border-\[\#e4d6b8\],
+html.dark .border-\[\#e3c4ca\],
+html.dark .border-\[\#e8d9dc\],
+html.dark .border-\[\#f0dde1\]{ border-color: #1f2937 !important; }
+
+html.dark .border-rose-200{ border-color: rgba(244,63,94,.35) !important; }
+html.dark .border-amber-200{ border-color: rgba(217,165,33,.35) !important; }
+html.dark .border-emerald-200,
+html.dark .border-emerald-100{ border-color: rgba(16,185,129,.35) !important; }
+
+html.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-gray-100 > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-y > :not([hidden]) ~ :not([hidden]){ border-color: #1f2937 !important; }
+
+/* ---------- Hover states ---------- */
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-gray-50:hover,
+html.dark .hover\:bg-\[\#fdf4f5\]:hover{ background-color: #1f2937 !important; }
+html.dark .hover\:bg-rose-50:hover{ background-color: rgba(225,29,72,.18) !important; }
+html.dark .hover\:text-\[\#7a1424\]:hover,
+html.dark .hover\:text-\[\#5a0f1b\]:hover{ color: #f3d27a !important; }
+html.dark .hover\:text-\[\#3b0a12\]:hover{ color: #3b0a12 !important; }
+html.dark .group:hover .group-hover\:text-\[\#9a1b2f\]{ color: #f3d27a !important; }
+
+/* ---------- Form controls ---------- */
+html.dark input:not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([type="range"]):not([type="color"]),
+html.dark select,
+html.dark textarea{
+    background-color: #0f172a !important;
+    color: #e2e8f0 !important;
+    border-color: #334155 !important;
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder{ color: #64748b !important; }
+html.dark input[type="file"]::file-selector-button{
+    background: rgba(217,165,33,.16) !important;
+    color: #f3d27a !important;
+    border: 0 !important;
+}
+html.dark select option{ background: #0f172a; color: #e2e8f0; }
+html.dark input[type="checkbox"],
+html.dark input[type="radio"]{ accent-color: #d9a521; }
+
+/* ---------- Tables ---------- */
+html.dark table{ color: #cbd5e1; }
+html.dark table thead,
+html.dark table thead tr{ background-color: #1e293b !important; }
+html.dark table thead th{ color: #cbd5e1 !important; border-color: #1f2937 !important; }
+html.dark table tbody td,
+html.dark table tbody th{ border-color: #1f2937 !important; }
+html.dark table tbody tr:hover{ background-color: rgba(51,65,85,.35) !important; }
+
+/* ---------- Dashboard shell components ---------- */
+html.dark .card,
+html.dark .stat-card{ background: #111827; border-color: #1f2937; color: #e2e8f0; }
+html.dark .card-head{ border-bottom-color: #1f2937; }
+html.dark .stat-card .label{ color: #94a3b8; }
+
+/* ---------- Course / class / major list pages (bku-*) ---------- */
+html.dark .bku-page{ background: #0b1120 !important; }
+html.dark .bku-card{ background: #111827 !important; border-color: #1f2937 !important; }
+html.dark .bku-card-head,
+html.dark .bku-card-bar{ background: #0f172a !important; border-color: #1f2937 !important; }
+html.dark .bku-input{
+    background-color: #0f172a !important;
+    border-color: #334155 !important;
+    color: #e2e8f0 !important;
+}
+html.dark .bku-panel{ background: #111827 !important; border-color: #334155 !important; }
+html.dark .bku-option:hover,
+html.dark .bku-option.is-active{ background: #1f2937 !important; color: #f3d27a !important; }
+html.dark .bk-page-btn{ background: #111827; border-color: #1f2937; color: #f3d27a; }
+html.dark .bk-pager{ color: #94a3b8; }
+html.dark .bk-size{ color: #e2e8f0; }
+
+/* ---------- Student portal soft cards ---------- */
+html.dark .st-card,
+html.dark .st-panel{ background: #111827 !important; border-color: #1f2937 !important; }
+
+/* ---------- SweetAlert ---------- */
+html.dark .swal2-popup{ background: #111827; color: #e2e8f0; }
+html.dark .swal2-title{ color: #f1f5f9; }
+html.dark .swal2-html-container{ color: #cbd5e1; }
+
+/* ---------- Page shells of the custom maroon/gold pages ---------- */
+html.dark .page-bg,
+html.dark .bk-page,
+html.dark .pm,
+html.dark .ts,
+html.dark .ps,
+html.dark .tg,
+html.dark .idz-i{ background: #0b1120 !important; color: #e2e8f0 !important; }
+
+html.dark .dash-shell{
+    background:
+        radial-gradient(900px 420px at 6% -10%, rgba(122,20,36,.35), transparent 60%),
+        radial-gradient(760px 420px at 100% 0%, rgba(217,165,33,.18), transparent 58%),
+        #0b1120 !important;
+    color: #e2e8f0 !important;
+}
+
+html.dark .st-shell{
+    background:
+        radial-gradient(900px 420px at 6% -10%, rgba(122,20,36,.35), transparent 60%),
+        radial-gradient(760px 420px at 100% 0%, rgba(217,165,33,.18), transparent 58%),
+        #0b1120 !important;
+    color: #e2e8f0 !important;
+    --ink: #e2e8f0; --muted: #94a3b8; --line: #1f2937;
+}
+
+/* ---------- Cards / panels ---------- */
+html.dark .form-card,
+html.dark .bk-card,
+html.dark .pm-card,
+html.dark .ts-card,
+html.dark .ps-card,
+html.dark .tg-card,
+html.dark .idz-i-card,
+html.dark .idz-top,
+html.dark .idz-tools,
+html.dark .idz-panel,
+html.dark .st-card,
+html.dark .st-kpi,
+html.dark .st-row,
+html.dark .stat-card{ background: #111827 !important; border-color: #1f2937 !important; color: #e2e8f0 !important; }
+
+html.dark .bk-card-head,
+html.dark .pm-bar,
+html.dark .ts-bar,
+html.dark .ts-box,
+html.dark .idz-panel-head,
+html.dark .idz-seg,
+html.dark .st-head,
+html.dark .th-brand,
+html.dark .pm th,
+html.dark .ts th{ background: #0f172a !important; border-color: #1f2937 !important; }
+
+html.dark .bk-card-head,
+html.dark .st-head{ border-bottom-color: #1f2937 !important; }
+
+html.dark .pm td,
+html.dark .ts td{ border-top-color: #1f2937 !important; }
+html.dark .pm tbody tr:hover td{ background: rgba(51,65,85,.35) !important; }
+
+/* ---------- Inputs on those pages ---------- */
+html.dark .bk-input,
+html.dark .bk-dd-toggle,
+html.dark .bk-dd-menu,
+html.dark .pm-input,
+html.dark .ts-input,
+html.dark .ps-input,
+html.dark .tg-input,
+html.dark .idz-i-input,
+html.dark .idz-input,
+html.dark .idz-color{ background: #0f172a !important; border-color: #334155 !important; color: #e2e8f0 !important; }
+html.dark .bk-dd-menu{ border-top-color: #d9a521 !important; }
+
+/* ---------- Text on those pages ---------- */
+html.dark .bk-label,
+html.dark .bk-size,
+html.dark .idz-field,
+html.dark .st-title,
+html.dark .d-title,
+html.dark .pm th,
+html.dark .ts th{ color: #f3d27a !important; }
+
+html.dark .idz-sub,
+html.dark .bk-pager,
+html.dark .bk-dd-note,
+html.dark .st-sub,
+html.dark .pm-bar button,
+html.dark .ts-bar button,
+html.dark .idz-tab{ color: #94a3b8 !important; }
+html.dark .pm-bar button[aria-pressed="true"],
+html.dark .ts-bar button[aria-pressed="true"]{ color: #fff !important; }
+
+/* ---------- Light buttons / tiles on those pages ---------- */
+html.dark .bk-btn-outline,
+html.dark .st-btn-outline,
+html.dark .idz-btn,
+html.dark .idz-i-btn-outline{ background: #111827 !important; border-color: #334155 !important; color: #f3d27a !important; }
+html.dark .st-btn-outline:hover{ background: #1f2937 !important; }
+html.dark .bk-tile{ background: rgba(255,255,255,.07) !important; color: #f3d27a !important; }
+html.dark .bk-tile-gold{ background: rgba(217,165,33,.18) !important; color: #f3d27a !important; }
+html.dark .idz-i-note{ background: #1f2937 !important; color: #cbd5e1 !important; }
+html.dark .meter{ background: #1e293b !important; }
+html.dark .ok{ background: rgba(16,185,129,.16) !important; color: #6ee7b7 !important; }
+html.dark .warn{ background: rgba(217,165,33,.16) !important; color: #fde68a !important; }
+
+/* Gold buttons keep dark text on their gold background */
+html.dark .bk-btn-gold, html.dark .bk-btn-gold *,
+html.dark .btn-gold, html.dark .btn-gold *,
+html.dark .pm-gold, html.dark .pm-gold *,
+html.dark .ts-gold, html.dark .ts-gold *,
+html.dark .ps-gold, html.dark .ps-gold *,
+html.dark .idz-i-btn-primary, html.dark .idz-i-btn-primary *,
+html.dark .idz-btn-save, html.dark .idz-btn-save *,
+html.dark .st-btn-gold, html.dark .st-btn-gold *{ color: #3b0a12 !important; }
+
+/* ---------- Student portal pills ---------- */
+html.dark .st-pill-ok{ background: rgba(16,185,129,.16); border-color: rgba(16,185,129,.4); color: #6ee7b7; }
+html.dark .st-pill-warn{ background: rgba(217,165,33,.16); border-color: rgba(217,165,33,.45); color: #fde68a; }
+html.dark .st-pill-bad{ background: rgba(244,63,94,.16); border-color: rgba(244,63,94,.4); color: #fecdd3; }
+html.dark .st-pill-info{ background: rgba(99,102,241,.16); border-color: rgba(99,102,241,.4); color: #c7d2fe; }
+
+/* ---------- Invoice Designer ---------- */
+html.dark .idz-preview{ background: #0f172a !important; border-color: #1f2937 !important; }
+html.dark .idz-stage{ background: #0b1120 !important; }
+html.dark .idz-tab.is-active,
+html.dark .idz-tab.active,
+html.dark .idz-tab[aria-selected="true"]{ background: #1f2937 !important; color: #f3d27a !important; }
+
+/* ---------- Report Designer (payment report Excel) ---------- */
+html.dark .rpd-i{ background: #0b1120 !important; color: #e2e8f0 !important; }
+html.dark .rpd-top,
+html.dark .rpd-tools,
+html.dark .rpd-panel{ background: #111827 !important; border-color: rgba(255,255,255,.08) !important; color: #e2e8f0 !important; }
+html.dark .rpd-panel-head{ background: #0f172a !important; border-bottom-color: rgba(255,255,255,.08) !important; }
+html.dark .rpd-tab{ color: #94a3b8 !important; }
+html.dark .rpd-tab[aria-selected="true"]{ background: #1f2937 !important; color: #f3d27a !important; }
+html.dark .rpd-field,
+html.dark .rpd-sub,
+html.dark .rpd-be-title,
+html.dark .rpd-blk-name{ color: #f1f5f9 !important; }
+html.dark .rpd-input,
+html.dark .rpd-mini,
+html.dark .rpd-btn,
+html.dark .rpd-tool-btn,
+html.dark .rpd-col input[type=text],
+html.dark .rpd-col input[type=number],
+html.dark .rpd-col select{ background: #0f172a !important; border-color: #334155 !important; color: #e2e8f0 !important; }
+html.dark .rpd-blk,
+html.dark .rpd-be,
+html.dark .rpd-col,
+html.dark .rpd-upload{ background: #0f172a !important; border-color: rgba(255,255,255,.08) !important; }
+html.dark .rpd-preview{ background: #0f172a !important; border-color: #1f2937 !important; }
+html.dark .rpd-stage{ background: #0b1120 !important; }
+html.dark .rpd-note{ background: #1f2937 !important; color: #cbd5e1 !important; }
+
+/* =========================================================
+   DASHBOARD (layouts.dashboard.home) + REPORTS (tuition.reports)
+   ========================================================= */
+html.dark .d-card,
+html.dark .kpi-card,
+html.dark .module-card,
+html.dark .quick-tile{
+    background: #111827 !important;
+    border-color: rgba(255,255,255,.08) !important;
+    color: #e2e8f0 !important;
+}
+html.dark .d-card:hover,
+html.dark .module-card:hover,
+html.dark .quick-tile:hover{ border-color: rgba(217,165,33,.35) !important; }
+html.dark .d-head{ border-bottom-color: rgba(255,255,255,.08) !important; }
+html.dark .d-title{ color: #f1f5f9 !important; }
+html.dark .d-sub{ color: #94a3b8 !important; }
+html.dark .d-body{ color: #cbd5e1; }
+
+/* Icon tiles: keep the accent colour of the icon, soften the pastel background */
+html.dark .kpi-icon,
+html.dark .module-icon,
+html.dark .rp-tile,
+html.dark .st-tile,
+html.dark .quick-icon{
+    background-color: rgba(255,255,255,.07) !important;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.06);
+}
+/* inline accent colours are meant for a white background → lighten the glyphs */
+html.dark .kpi-icon i,
+html.dark .module-icon i,
+html.dark .rp-tile i,
+html.dark .st-tile i,
+html.dark .quick-icon i{ filter: brightness(1.75) saturate(1.1); }
+
+/* select arrows (dark maroon SVG) → gold so they stay visible on dark */
+html.dark select.bk-input,
+html.dark select.bku-input{
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23f3d27a' stroke-width='2'%3E%3Cpath d='M6 8l4 4 4-4'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: right .85rem center !important;
+    background-size: 1.1rem !important;
+    color: #e2e8f0 !important;
+}
+
+/* small pills / links / chips */
+html.dark .view-all{
+    color: #f3d27a !important;
+    background: rgba(217,165,33,.12) !important;
+    border-color: rgba(217,165,33,.25) !important;
+}
+html.dark .view-all:hover{ background: #7a1424 !important; color: #fff !important; border-color: #7a1424 !important; }
+html.dark .module-arrow{ color: #64748b; }
+html.dark .legend-chip{
+    background: #0f172a !important;
+    color: #cbd5e1 !important;
+    border-color: #1f2937 !important;
+}
+html.dark .legend-chip:hover{ border-color: rgba(217,165,33,.45) !important; color: #f3d27a !important; }
+
+/* lists + scrollbars */
+html.dark .recent-row:hover{ background: #1b2436 !important; }
+html.dark .dash-scroll::-webkit-scrollbar-thumb{ background: #334155 !important; }
+html.dark .grade-track,
+html.dark .grade-col{ color: #cbd5e1; }
+
+/* SVG charts (dashboard + reports share these) */
+html.dark .grid-line{ stroke: #1f2a3d !important; }
+html.dark .axis-label{ fill: #94a3b8 !important; }
+html.dark .chart-dot{ stroke: #111827 !important; }
+html.dark .bar-rect:hover{ filter: drop-shadow(0 6px 12px rgba(0,0,0,.55)); }
+html.dark .donut-seg:hover{ filter: drop-shadow(0 4px 10px rgba(0,0,0,.55)); }
+html.dark .d-card svg text{ fill: #94a3b8; }
+
+/* reports: tables */
+html.dark .bk-table thead th{
+    background: #0f172a !important;
+    color: #f3d27a !important;
+    border-bottom-color: #d9a521 !important;
+}
+html.dark .bk-table tbody td{
+    color: #cbd5e1 !important;
+    border-bottom-color: #1f2937 !important;
+}
+html.dark .bk-table tbody tr:hover{ background: #1b2436 !important; }
+html.dark .bk-code{ background: rgba(217,165,33,.15) !important; color: #f3d27a !important; }
+html.dark .bk-pill-Enrolled{ background: rgba(217,165,33,.16) !important; border-color: rgba(217,165,33,.45) !important; color: #fde68a !important; }
+
+/* reports: dropdown + pagination */
+html.dark .bk-dd-option{ color: #cbd5e1 !important; }
+html.dark .bk-dd-option:hover{ background: #1f2937 !important; color: #fff !important; }
+html.dark .bk-dd-go{ background: #7a1424; color: #fff; }
+html.dark .bk-page-btn[aria-current="page"]{
+    background: linear-gradient(135deg, #f7d582, #d9a521) !important;
+    color: #3b0a12 !important;
+    border-color: #d9a521 !important;
+}
+html.dark .bk-page-btn:hover{ background: #1f2937 !important; }
+html.dark .bk-pager{ color: #94a3b8 !important; }
+
+/* =========================================================
+   CLASSES (layouts.classes.*) · ATTENDANCE · STUDENT SCORES (bk-*)
+   · TUITION SETTINGS (ps-*)
+   ========================================================= */
+
+/* ---------- Classes list / show / create ---------- */
+html.dark .panel,
+html.dark .panel-head{ background: #111827 !important; border-color: #1f2937 !important; }
+html.dark .panel-head{ background: #0f172a !important; }
+
+html.dark .field,
+html.dark .entries-select{ background: #0f172a !important; color: #e2e8f0 !important; border-color: #334155 !important; }
+html.dark .field:focus{ background: #0f172a !important; border-color: #d9a521 !important; color: #e2e8f0 !important; }
+html.dark .field:hover:not(:focus){ border-color: #334155 !important; }
+html.dark select.field,
+html.dark .entries-select{
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23f3d27a' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: right .8rem center !important;
+}
+
+html.dark .data-table thead th{
+    background: #0f172a !important;
+    color: #f3d27a !important;
+    border-bottom-color: #d9a521 !important;
+}
+html.dark .data-table tbody td{ color: #cbd5e1 !important; border-bottom-color: #1f2937 !important; }
+html.dark .data-table tbody tr:hover{ background: #1b2436 !important; }
+
+html.dark .code-badge{ background: rgba(217,165,33,.15) !important; color: #f3d27a !important; }
+html.dark .year-badge{ background: rgba(217,165,33,.14) !important; color: #fde68a !important; border-color: rgba(217,165,33,.45) !important; }
+html.dark .pill-ok{ background: rgba(16,185,129,.16) !important; color: #6ee7b7 !important; }
+html.dark .pill-no{ background: rgba(244,63,94,.16) !important; color: #fecdd3 !important; }
+
+html.dark .icon-view{ background: rgba(217,165,33,.16) !important; color: #f3d27a !important; }
+html.dark .icon-view:hover{ background: #7a1424 !important; color: #fff !important; }
+html.dark .icon-edit{ background: rgba(217,165,33,.16) !important; color: #f3d27a !important; }
+html.dark .icon-del{ background: #1f2937 !important; color: #cbd5e1 !important; }
+html.dark .icon-del:hover{ background: #e11d48 !important; color: #fff !important; }
+html.dark .btn-ghost{ background: #111827 !important; color: #f3d27a !important; border-color: #d9a521 !important; }
+html.dark .btn-ghost:hover{ background: rgba(217,165,33,.16) !important; }
+
+/* ---------- Attendance / Scores (bk-* family) ---------- */
+html.dark .bk-tab-idle{ background: #111827 !important; border-color: #1f2937 !important; color: #f3d27a !important; }
+html.dark .bk-tab-idle:hover{ background: #1f2937 !important; }
+html.dark .bk-tab-active{ background: #7a1424 !important; border-color: #d9a521 !important; color: #fff !important; }
+
+html.dark .bk-pill-active,
+html.dark .bk-pill-submitted{ background: rgba(16,185,129,.16) !important; border-color: rgba(16,185,129,.4) !important; color: #6ee7b7 !important; }
+html.dark .bk-pill-inactive,
+html.dark .bk-pill-none{ background: rgba(244,63,94,.16) !important; border-color: rgba(244,63,94,.4) !important; color: #fecdd3 !important; }
+html.dark .bk-pill-draft{ background: rgba(217,165,33,.16) !important; border-color: rgba(217,165,33,.45) !important; color: #fde68a !important; }
+
+html.dark .bk-badge{ background: rgba(217,165,33,.16) !important; border-color: rgba(217,165,33,.45) !important; color: #f3d27a !important; }
+
+html.dark .bk-icon-delete{ background: #1f2937 !important; color: #cbd5e1 !important; }
+html.dark .bk-icon-delete:hover{ background: #e11d48 !important; color: #fff !important; }
+html.dark .bk-btn-ghost,
+html.dark .bk-btn-clear{ background: #111827 !important; border-color: #d9a521 !important; color: #f3d27a !important; }
+html.dark .bk-btn-ghost:hover,
+html.dark .bk-btn-clear:hover{ background: rgba(217,165,33,.16) !important; }
+
+html.dark .bk-filter{ background: #111827 !important; border-color: #1f2937 !important; }
+html.dark .bk-filter label{ color: #f3d27a !important; }
+html.dark .bk-bar{ background: rgba(17,24,39,.96) !important; border-top-color: #d9a521 !important; }
+
+html.dark select.bk-size-select{
+    background-color: #0f172a !important;
+    border-color: #334155 !important;
+    color: #e2e8f0 !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23f3d27a' stroke-width='2'%3E%3Cpath d='M6 8l4 4 4-4'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: right .65rem center !important;
+    background-size: 1.1rem !important;
+}
+
+/* ---------- Tuition settings (ps-*) ---------- */
+html.dark .ps-tab{ background: #111827 !important; border-color: #1f2937 !important; color: #e2e8f0 !important; }
+html.dark .ps-tab:hover{ border-color: rgba(217,165,33,.45) !important; }
+html.dark .ps-pill{ color: #e2e8f0; }
+html.dark .ps-btn{ background: #7a1424; color: #fff; }
